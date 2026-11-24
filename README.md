@@ -2,8 +2,8 @@
 # Vertex Enterprise HRM
 ### Human Capital Management & Strategic Payroll Ecosystem
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg?style=for-the-badge)](https://github.com/khdxsohee/Vertex-Enterprise-HRM)
-[![License](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)](https://github.com/khdxsohee/Vertex-Enterprise-HRM)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg?style=for-the-badge)](https://github.com/farhan-swe/Vertex-Enterprise-HRM)
+[![License](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)](https://github.com/farhan-swe/Vertex-Enterprise-HRM)
 [![AI](https://img.shields.io/badge/Powered%20By-Gemini%203.0-orange.svg?style=for-the-badge)](https://ai.google.dev/)
 [![Tech](https://img.shields.io/badge/UI-Tailwind%20CSS-38bdf8.svg?style=for-the-badge)](https://tailwindcss.com/)
 
@@ -44,7 +44,7 @@ Powered by **Google Gemini 3.0**, this module acts as a virtual financial audito
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/khdxsohee/Vertex-Enterprise-HRM.git
+   git clone https://github.com/farhan-swe/Vertex-Enterprise-HRM.git
    cd Vertex-Enterprise-HRM
    ```
 
@@ -62,9 +62,8 @@ Vertex Enterprise HRM is designed with a **Privacy-First** approach. All employe
 ---
 
 ## 👨‍💻 Developed By
-**Khalid Software House**  
+**Farhan**  
 Strategic Enterprise Solutions for the Digital Age.  
-[Visit Website](https://khalid-software-house.web.app/)
 
 ---
 
